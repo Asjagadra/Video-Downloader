@@ -1,10 +1,10 @@
 {
- "version": "1.3.1",
- "code": 5,
+ "version": "1.3.2",
+ "code": 6,
  "shell": 2,
- "file": "mise-a-jour-1.3.1.zip",
+ "file": "mise-a-jour-1.3.2.zip",
  "notes": {
-  "fr": "Corrections, et des messages d'erreur plus précis quand un lien échoue.",
-  "en": "Fixes, and clearer error messages when a link fails."
+  "fr": "Meilleure connexion aux serveurs de vidéos qui ne répondent pas du premier coup.",
+  "en": "Better connection to video servers that do not respond the first time."
  }
 }
