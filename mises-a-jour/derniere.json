@@ -1,10 +1,10 @@
 {
- "version": "1.2.0",
- "code": 3,
- "shell": 1,
- "file": "mise-a-jour-1.2.0.zip",
+ "version": "1.3.0",
+ "code": 4,
+ "shell": 2,
+ "file": "mise-a-jour-1.3.0.zip",
  "notes": {
-  "fr": "Nouveaux sites : TikTok, Instagram, X, Facebook, Vimeo, Dailymotion et Twitch.",
-  "en": "New sites: TikTok, Instagram, X, Facebook, Vimeo, Dailymotion and Twitch."
+  "fr": "Historique plus pratique au doigt : glisse une vidéo sur le côté pour la retirer. Le dossier des vidéos s'appelle Video Downloader et se change dans les réglages.",
+  "en": "History is easier to use by touch: swipe a video sideways to remove it. The video folder is now called Video Downloader and can be changed in settings."
  }
 }
