@@ -1,7 +1,10 @@
 {
- "version": "1.1.0",
- "code": 2,
+ "version": "1.2.0",
+ "code": 3,
  "shell": 1,
- "file": "mise-a-jour-1.1.0.zip",
- "notes": {}
+ "file": "mise-a-jour-1.2.0.zip",
+ "notes": {
+  "fr": "Nouveaux sites : TikTok, Instagram, X, Facebook, Vimeo, Dailymotion et Twitch.",
+  "en": "New sites: TikTok, Instagram, X, Facebook, Vimeo, Dailymotion and Twitch."
+ }
 }
